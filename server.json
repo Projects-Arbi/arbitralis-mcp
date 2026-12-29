@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "br.com.arbitralis/arbitralis",
+  "name": "io.github.Projects-Arbi/arbitralis",
   "title": "Arbitralis",
   "description": "Extrajudicial notifications, Lexi negotiations and digital arbitration from your Arbitralis office.",
   "repository": {
