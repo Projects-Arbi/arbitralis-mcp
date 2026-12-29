@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arbitralis": {
+      "type": "streamable-http",
+      "url": "https://mcp.arbitralis.com.br/mcp"
+    }
+  }
+}

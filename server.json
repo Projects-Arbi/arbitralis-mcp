@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.arbitralis/arbitralis",
+  "title": "Arbitralis",
+  "description": "Extrajudicial notifications, Lexi negotiations and digital arbitration from your Arbitralis office.",
+  "repository": {
+    "url": "https://github.com/Projects-Arbi/arbitralis-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.arbitralis.com.br/mcp"
+    }
+  ]
+}

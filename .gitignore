@@ -1,0 +1,6 @@
+key.pem
+*.pem
+*.key
+.env
+.env.*
+.mcpregistry_*

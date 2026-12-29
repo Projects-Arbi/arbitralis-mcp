@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "arbitralis",
+  "version": "1.0.0",
+  "description": "Extrajudicial notifications, Lexi negotiations and digital arbitration from your Arbitralis office.",
+  "author": {
+    "name": "Arbitralis",
+    "email": "suporte@arbitralis.com.br"
+  },
+  "homepage": "https://ajuda.arbitralis.com.br/docs/mcp/visao-geral"
+}
