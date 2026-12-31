@@ -12,7 +12,7 @@ Actions that reach other people (sending notifications, starting, resuming or cl
 
 ## Requirements
 
-- An active Arbitralis account and membership in an active office. The connector is usable on the Arbitralis Free plan.
+- An active Arbitralis account and membership in an active office. Notifications work on the Arbitralis Free plan; Lexi negotiations and digital arbitration require the corresponding paid module.
 - A Viewer role can read. An Editor role or higher is needed to write or to run actions that reach other people.
 
 ## Connect

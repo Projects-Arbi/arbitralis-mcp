@@ -6,7 +6,7 @@ The Arbitralis MCP server connects Gemini CLI to the user's own Arbitralis offic
 
 The server is remote (Streamable HTTP) at https://mcp.arbitralis.com.br/mcp and uses OAuth. On first use, run `/mcp auth arbitralis`, sign in on the Arbitralis authorization screen and authorize one office. Never ask the user to share a password or token in the chat.
 
-The user needs an active Arbitralis account and membership in an active office (usable on the Arbitralis Free plan). A Viewer role can read; an Editor role or higher is needed to write or to run actions that reach other people.
+The user needs an active Arbitralis account and membership in an active office. Notifications work on the Arbitralis Free plan; Lexi negotiations and digital arbitration require the corresponding paid module. A Viewer role can read; an Editor role or higher is needed to write or to run actions that reach other people.
 
 ## What the tools do
 
