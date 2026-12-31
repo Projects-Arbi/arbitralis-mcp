@@ -10,6 +10,8 @@ Connect Grok Bot and Cursor to your Arbitralis office for extrajudicial notifica
 
 Actions that reach other people (sending notifications, starting, resuming or closing negotiations, filing an arbitral case) run when called. Review the preview when one is available and approve each action. The connector does not transfer money or make payments, and it does not provide legal advice.
 
+Notifications are sent from the user's own Arbitralis office, with the sender identified, and recipients who have opted out are automatically skipped.
+
 ## Requirements
 
 - An active Arbitralis account and membership in an active office. Notifications work on the Arbitralis Free plan; Lexi negotiations and digital arbitration require the corresponding paid module.
